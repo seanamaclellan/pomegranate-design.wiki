@@ -9,5 +9,5 @@ Pomegranate comes from what this app is: Purchase Order Mobile App (POMA).
 
 Pomegranate will have 2 user interfaces.  One is a mobile app that lets people perform regular work.  The other is a web app that lets administrators do administrative work.
 
-[Pomegranate Mobile App](mobile-app-overview)
-[Pomegranate Admin Web App](web-app-overview)
+* [Pomegranate Mobile App](mobile-app-overview)
+* [Pomegranate Admin Web App](web-app-overview)
