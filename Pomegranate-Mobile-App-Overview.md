@@ -36,6 +36,15 @@ Where a User creates a new Order.
 
 <img width="912" height="576" alt="NewOrderPage" src="https://github.com/user-attachments/assets/a9eb4142-452f-4740-a7ec-dd9aaaf392ab" />
 
+The "Supplier" field is a drop-down of Suppliers that the Order can be sent to.  Select one from the list.
+
+The "Order # Prefix" field is an entry field that will be filled in with the default for the Supplier, once the Supplier is chosen.  The user can enter a different value if they need to.
+
+The "Save" button saves the current information about the Order and returns the user to the "Orders Page".
+
+The "Send" button saves the current information about the Order, sends the Order to the Supplier and returns the user to the "Orders Page".
+
+The "Cancel" button returns the user to the "Orders Page" without saving any information about the Order.
 
 ### Add Item Popup and Delete Item Popup (Popups from the New Order Page)
 
