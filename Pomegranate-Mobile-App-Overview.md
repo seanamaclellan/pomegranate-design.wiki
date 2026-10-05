@@ -37,7 +37,7 @@ Where a User creates a new Order.
 <img width="912" height="576" alt="NewOrderPage" src="https://github.com/user-attachments/assets/a9eb4142-452f-4740-a7ec-dd9aaaf392ab" />
 
 
-### Popups from the New Order Page
+### Add Item Popup and Delete Item Popup (Popups from the New Order Page)
 
 <img width="912" height="672" alt="OrderPagePopups" src="https://github.com/user-attachments/assets/b5b9f32b-119a-4220-b293-6faf514c4491" />
 
