@@ -1,5 +1,8 @@
-Overview of the Pomegranate Mobile App:
+Pomegranate Mobile App
 
+The Pomegranate Mobile App is intended to help manage Orders for those who mostly use email for those orders.
+
+Overview of the Pomegranate Mobile App:
 ```mermaid
 stateDiagram-v2
     [*] --> Loading
@@ -13,7 +16,14 @@ stateDiagram-v2
     Messages --> Orders
     Messages --> Message
 ```
+
+## Login Page
+
 <img width="912" height="576" alt="LoginPage" src="https://github.com/user-attachments/assets/68f1bb51-9b21-44c1-a64a-f1bd2590a3e1" />
+
+Typical login page.  User provides login information that was setup by their administrator and then they can get to work.
+Login is stored so users only need to login once per day.
+
 <img width="913" height="612" alt="OrdersPage" src="https://github.com/user-attachments/assets/fcd8bc3f-d3a3-47b5-9311-fbf663324d16" />
 <img width="912" height="576" alt="NewOrderPage" src="https://github.com/user-attachments/assets/a9eb4142-452f-4740-a7ec-dd9aaaf392ab" />
 <img width="912" height="672" alt="OrderPagePopups" src="https://github.com/user-attachments/assets/b5b9f32b-119a-4220-b293-6faf514c4491" />
