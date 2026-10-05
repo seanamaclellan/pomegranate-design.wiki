@@ -42,7 +42,7 @@ Where a User creates a new Order.
 <img width="912" height="672" alt="OrderPagePopups" src="https://github.com/user-attachments/assets/b5b9f32b-119a-4220-b293-6faf514c4491" />
 
 
-## Edit Order Page
+## Order Page
 
 <img width="912" height="576" alt="EditOrderPage" src="https://github.com/user-attachments/assets/717d3910-7702-4a30-9eab-9ad203ba18b6" />
 
