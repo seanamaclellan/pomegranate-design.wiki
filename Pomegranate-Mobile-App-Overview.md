@@ -14,3 +14,13 @@ stateDiagram-v2
     Messages --> Message
 ```
 <img width="912" height="576" alt="LoginPage" src="https://github.com/user-attachments/assets/68f1bb51-9b21-44c1-a64a-f1bd2590a3e1" />
+<img width="913" height="612" alt="OrdersPage" src="https://github.com/user-attachments/assets/fcd8bc3f-d3a3-47b5-9311-fbf663324d16" />
+<img width="912" height="576" alt="NewOrderPage" src="https://github.com/user-attachments/assets/a9eb4142-452f-4740-a7ec-dd9aaaf392ab" />
+<img width="912" height="672" alt="OrderPagePopups" src="https://github.com/user-attachments/assets/b5b9f32b-119a-4220-b293-6faf514c4491" />
+<img width="912" height="576" alt="EditOrderPage" src="https://github.com/user-attachments/assets/717d3910-7702-4a30-9eab-9ad203ba18b6" />
+<img width="912" height="516" alt="ViewMessagePopup" src="https://github.com/user-attachments/assets/2b632237-9b95-49bd-98cc-2e2b4364b4de" />
+
+<img width="912" height="576" alt="MessagesPage" src="https://github.com/user-attachments/assets/40cbfaef-5ca1-484e-88a9-cb1d446e0df7" />
+<img width="912" height="576" alt="MessagePage" src="https://github.com/user-attachments/assets/0906fd3c-bcaf-4c9c-bf83-d5656aa3521e" />
+<img width="912" height="516" alt="NewMessagePopup" src="https://github.com/user-attachments/assets/864bab75-f895-4a93-b862-4b84862ff59d" />
+
