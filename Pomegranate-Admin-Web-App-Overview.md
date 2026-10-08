@@ -4,19 +4,79 @@ The Pomegranate Admin Web App allows someone to create a Business Account and ma
 
 ## Home Page
 
+The first page of the web site, users don't have to be logged in to view this page.
+
+The page has some self-promotion and site-wide statistics.
+The page also has two buttons:
+* Login - takes the user to the Login Page
+* Signup - takes the user to the Signup Page
+
+
 ## Signup Page
+
+The Signup Page allows new users to create a Business Account and a User Account.
+
+The page has fields to enter the Business Account:
+* Business Name - must be unique.
+* Admin User Name - name of the first user who is the initial Admin user.
+* Admin User Email - email address of the initial Admin user.
+* Admin User Password - password for the initial Admin user.
+* Billing information - TBD
+
+The page has two buttons:
+* Signup - submit the Business information to create a Business Account.  Business information is validated.  If errors are found while trying to create the Business Account, appropriate error messages will be displayed.  If the Business account is successfully created, the user is taken to the Login Page.
+* Cancel - returns the user to the Home Page.
+
 
 ## Login Page
 
+The Login Page allows existing users to authenticate themselves so they can perform Administrative functions.
+
+The page has two fields:
+* User Email - email address of the user that is logging in.
+* User Password - password of the user that is logging in.
+
+The page has two buttons:
+* Login - submits the user's information for authentication.  If authentication fails, the user stays on the Login Page with appropriate error messages displayed.  If authentication is successful, the user is taken to the Admin Summary Page.
+* Cancel - returns the user to the Home Page.
+
+
 ## Admin Summary Page
 
-Displays a summary of the Business Account:
-1. Number of Suppliers
-2. Number of Users
+The Admin Summary Page displays a summary of the Business Account:
+* Number of Suppliers
+* Number of Users
+* Number of Active Orders
+
+The page has two navigation buttons:
+* User Admin - takes the user to the User Admin Page
+* Supplier Admin - takes the user to the Supplier Admin Page
+
 
 ## User Admin Page
 
+The User Admin Page allows administrative users to manage the Users in the Business Account.
+
+The page displays a paginated list of Users.  
+Each listed User has two buttons:
+* Edit User - opens the Edit User Popup.
+* Delete User - opens the Delete User Confirmation Popup.
+
+The page has a button:
+* Add User - opens the Add User Popup.
+
 ### Add User Popup
+
+The Add User Popup allows administrative users to enter information about a user they wish to add to the system.
+
+The popup has the following fields:
+* User Name - name of the new user who is being added.
+* User Email - email address of the new user who is being added.
+* User Password - password for the new user who is being added.
+
+The popup has two buttons:
+* Save - submits the entered user information to the service for adding.  If there are errors while attempting the add, the administrative user will be kept on the Add User Popup and appropriate error messages will be displayed.  If the new user is successfully added, the administrative user will be returned to the User Admin Page.
+* Cancel - returns the user to the User Admin Page.
 
 ### Edit User Popup
 
