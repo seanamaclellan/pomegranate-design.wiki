@@ -72,13 +72,20 @@ The Add User Popup allows administrative users to enter information about a user
 The popup has the following fields:
 * User Name - name of the new user who is being added.
 * User Email - email address of the new user who is being added.
-* User Password - password for the new user who is being added.
+* ~~User Password - password for the new user who is being added.~~
 
 The popup has two buttons:
-* Save - submits the entered user information to the service for adding.  If there are errors while attempting the add, the administrative user will be kept on the Add User Popup and appropriate error messages will be displayed.  If the new user is successfully added, the administrative user will be returned to the User Admin Page.
-* Cancel - returns the user to the User Admin Page.
+* Save - submits the entered user information to the service for adding.
+    * If there are errors while attempting the add, the administrative user will be kept on the Add User Popup and appropriate error messages will be displayed.  
+    * If the new user is successfully added, the popup will close and the administrative user will be returned to the User Admin Page. Also, an email will be sent to the user's address containing a link to the Set Password Page, where the user can complete the setup of their user account.
+* Cancel - closes the popup, returning the user to the User Admin Page.
 
 ### Edit User Popup
+
+The Edit User Popup allows administrative users to update information about a user in the system.
+
+The popup has the following fields:
+* User Name - name of the user.
 
 ### Delete User Confirmation Popup
 
