@@ -24,7 +24,10 @@ The page has fields to enter the Business Account:
 * Billing information - TBD
 
 The page has two buttons:
-* Signup - submit the Business information to create a Business Account.  Business information is validated.  If errors are found while trying to create the Business Account, appropriate error messages will be displayed.  If the Business account is successfully created, the user is taken to the Login Page.
+* Signup - submit the Business information to create a Business Account.  
+    * Business information is validated.  
+    * If errors are found while trying to create the Business Account, appropriate error messages will be displayed.  
+    * If the Business account is successfully created, the user is taken to the Login Page.
 * Cancel - returns the user to the Home Page.
 
 
@@ -37,7 +40,9 @@ The page has two fields:
 * User Password - password of the user that is logging in.
 
 The page has two buttons:
-* Login - submits the user's information for authentication.  If authentication fails, the user stays on the Login Page with appropriate error messages displayed.  If authentication is successful, the user is taken to the Admin Summary Page.
+* Login - submits the user's information for authentication.  
+    * If authentication fails, the user stays on the Login Page with appropriate error messages displayed.  
+    * If authentication is successful, the user is taken to the Admin Summary Page.
 * Cancel - returns the user to the Home Page.
 
 
@@ -57,7 +62,8 @@ The page has two navigation buttons:
 
 The User Admin Page allows administrative users to manage the Users in the Business Account.
 
-The page displays a paginated list of Users.  
+The page displays a paginated list of Users.
+
 Each listed User has two buttons:
 * Edit User - opens the Edit User Popup.
 * Delete User - opens the Delete User Confirmation Popup.
@@ -72,7 +78,6 @@ The Add User Popup allows administrative users to enter information about a user
 The popup has the following fields:
 * User Name - name of the new user who is being added.
 * User Email - email address of the new user who is being added.
-* ~~User Password - password for the new user who is being added.~~
 
 The popup has two buttons:
 * Save - submits the entered user information to the service for adding.
@@ -80,18 +85,60 @@ The popup has two buttons:
     * If the new user is successfully added, the popup will close and the administrative user will be returned to the User Admin Page. Also, an email will be sent to the user's address containing a link to the Set Password Page, where the user can complete the setup of their user account.
 * Cancel - closes the popup, returning the user to the User Admin Page.
 
+
 ### Edit User Popup
 
 The Edit User Popup allows administrative users to update information about a user in the system.
 
 The popup has the following fields:
 * User Name - name of the user.
+* User Email - read only field, email address of the user.
+ 
+The popup has the following buttons:
+* Save - submits the user information to the service for updating, closes the popup, returning the user to the User Admin Page.
+* Cancel - closes the popup, returning the user to the User Admin Page, no values are saved.
+* Reset Password - sends an email to the user's address containing a link to the Set Password Page.
+
 
 ### Delete User Confirmation Popup
 
+The Delete User Confirmation Popup allows administrative users to confirm delete of a user account.
+
+The popup has the following fields:
+* User Name - name of the user, read only field.
+* User Email - email address of the user, read only field.
+
+The popup has the following buttons:
+* Delete - the user account is removed, the popup is closed, returning the user to the User Admin Page.
+* Cancel - no user is deleted, the popup is closed, returning the user to the User Admin Page.
+
+
 ## Supplier Admin Page
 
+The Supplier Admin Page allows administrative users to manage the Suppliers in the Business account.
+
+The page displays a paginated list of Suppliers.
+
+Each listed Supplier has two buttons:
+* Edit Supplier - opens the Edit Supplier Popup.
+* Delete Supplier - opens the Delete Supplier Confirmation Popup.
+
+The page has a button:
+* Add Supplier - opens the Add Supplier Popup.
+
 ### Add Supplier Popup
+
+The Add Supplier Popup allows administrative users to enter information about a Supplier they wish to add to the system.
+
+The popup has the following fields:
+* Supplier Name - name of the new user who is being added.
+* Supplier Email - email address of the new user who is being added.
+
+The popup has two buttons:
+* Save - submits the entered user information to the service for adding.
+    * If there are errors while attempting the add, the administrative user will be kept on the Add User Popup and appropriate error messages will be displayed.  
+    * If the new user is successfully added, the popup will close and the administrative user will be returned to the User Admin Page. Also, an email will be sent to the user's address containing a link to the Set Password Page, where the user can complete the setup of their user account.
+* Cancel - closes the popup, returning the user to the User Admin Page.
 
 ### Edit Supplier Popup
 
