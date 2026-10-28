@@ -2,7 +2,7 @@
 
 The Pomegranate Admin Web App allows someone to create a Business Account and manage Suppliers and Users that belong to that Business Account.
 
-## Home Page
+## Landing Page
 
 The first page of the web site, users don't have to be logged in to view this page.
 
@@ -41,7 +41,7 @@ The page has two buttons:
 * Cancel - returns the user to the Home Page.
 
 
-## Admin Summary Page
+## Home Page
 
 The Admin Summary Page displays a summary of the Business Account:
 * Number of Suppliers
