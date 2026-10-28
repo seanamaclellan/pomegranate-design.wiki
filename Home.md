@@ -11,4 +11,4 @@ Pomegranate is for Buyers who send purchase orders via email.
 Pomegranate will have 2 user interfaces.  One is a mobile app that lets people perform regular work.  The other is a web app that lets administrators do administrative work.
 
 * [Pomegranate Mobile App](Pomegranate-Mobile-App-Overview)
-* [Pomegranate Admin Web App](web-app-overview)
+* [Pomegranate Admin Web App](Pomegranate-Admin-Web-App-Overview)
