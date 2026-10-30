@@ -28,6 +28,7 @@ The page has fields to enter the Business Account:
 * Admin User Name - name of the first user who is the initial Admin user, required field.
 * Admin User Email - email address of the initial Admin user, required field.
 * Admin User Password - password for the initial Admin user, required field.
+* Default Order Number Prefix - value to add to the beginning of an Order number for this Supplier, optional field.
 * Billing information - TBD
 
 The page has two buttons:
