@@ -29,6 +29,10 @@ The page has fields to enter the Business Account:
 * Admin User Email - email address of the initial Admin user, required field.
 * Admin User Password - password for the initial Admin user, required field.
 * Default Order Number Prefix - value to add to the beginning of an Order number for this Supplier, optional field.
+* Order Details Format - how should the details of an order be formatted when sending to the Supplier, required field.  This should be a drop down of the following choices:
+    * Email body - the order details will be included in the body of the email as a white-space padded table.
+    * CSV attachment - the order details will be in an attachment to the email, the attachment will be a CSV (comma separated values) file.
+    * Excel attachment - the order details will be in an attachment to the email, the attachment will be an Excel spreadsheet file.
 * Billing information - TBD
 
 The page has two buttons:
