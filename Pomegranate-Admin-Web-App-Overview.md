@@ -2,6 +2,11 @@
 
 The Pomegranate Admin Web App allows someone to create a Business Account and manage Suppliers and Users that belong to that Business Account.
 
+Only administrative users that belong to the Business Account can access the Admin Web App.  Non-admin users can only use the Mobile App to create and manage Orders.
+
+This is a site for getting work done, so, while it should not be ugly, functionality and ease of use are the primary concerns.
+
+
 ## Landing Page
 
 The first page of the web site, users don't have to be logged in to view this page.
