@@ -18,6 +18,13 @@ The Signup Page allows new users to create a Business Account and a User Account
 
 The page has fields to enter the Business Account:
 * Business Name - must be unique, required field.
+* Business Address:
+    * Street address 1 - first street address, required field.
+    * Street address 2 - second street address, optional field.
+    * Suite number - suite or apartment number, optional field.
+    * City - city part of the address, required field.
+    * State - state part of the address, required field.
+    * Zip Code - zip code part of the address, required field.
 * Admin User Name - name of the first user who is the initial Admin user, required field.
 * Admin User Email - email address of the initial Admin user, required field.
 * Admin User Password - password for the initial Admin user, required field.
