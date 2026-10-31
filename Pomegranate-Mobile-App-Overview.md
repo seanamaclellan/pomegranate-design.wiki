@@ -17,6 +17,11 @@ stateDiagram-v2
     Messages --> Message
 ```
 
+## Loading Page
+
+Typical loading page.  Should display a spinning pomegranate.
+
+
 ## Login Page
 
 Typical login page.  User provides login information that was setup by their administrator and then they can get to work.
@@ -24,11 +29,13 @@ Login is stored so users only need to login once per day.
 
 <img width="912" height="576" alt="LoginPage" src="https://github.com/user-attachments/assets/68f1bb51-9b21-44c1-a64a-f1bd2590a3e1" />
 
+
 ## Orders Page
 
 This is where users can manage Orders (review existing Orders or create new ones).
 
 <img width="913" height="612" alt="OrdersPage" src="https://github.com/user-attachments/assets/fcd8bc3f-d3a3-47b5-9311-fbf663324d16" />
+
 
 ## New Order Page
 
