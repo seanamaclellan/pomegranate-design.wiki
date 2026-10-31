@@ -21,6 +21,11 @@ The page also has two buttons:
 
 The Signup Page allows new users to create a Business Account and a User Account.
 
+The Signup Page should describe how the system works and what it costs.
+The two Apps (mobile app for managing Orders and the Web app for administrative tasks).
+The cost per month based on number of users and when billing will happen.
+The first month free.
+
 The page has fields to enter the Business Account:
 * Business Name - must be unique, required field.
 * Business Address:
