@@ -70,9 +70,10 @@ The Admin Summary Page displays a summary of the Business Account:
 * Number of Users
 * Number of Active Orders
 
-The page has two navigation buttons:
+The page has the following buttons:
 * User Admin - takes the user to the User Admin Page
 * Supplier Admin - takes the user to the Supplier Admin Page
+* Logout - logs the user out, returns them to the Landing Page
 
 
 ## User Admin Page
@@ -85,8 +86,9 @@ Each listed User has two buttons:
 * Edit User - opens the Edit User Popup.
 * Delete User - opens the Delete User Confirmation Popup.
 
-The page has a button:
+The page has the following buttons:
 * Add User - opens the Add User Popup.
+* Logout - logs the user out, returns them to the Landing Page
 
 ### Add User Popup
 
@@ -144,8 +146,9 @@ Each listed Supplier has two buttons:
 * Edit Supplier - opens the Edit Supplier Popup.
 * Delete Supplier - opens the Delete Supplier Confirmation Popup.
 
-The page has a button:
+The page has the following buttons:
 * Add Supplier - opens the Add Supplier Popup.
+* Logout - logs the user out, returns them to the Landing Page
 
 ### Add Supplier Popup
 
