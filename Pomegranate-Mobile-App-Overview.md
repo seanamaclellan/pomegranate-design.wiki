@@ -8,6 +8,7 @@ stateDiagram-v2
     [*] --> Loading
     Loading --> Login
     Login --> Orders
+    Loading --> Orders
     Orders --> Order
     Orders --> NewOrder
     Orders --> Messages
